@@ -1,0 +1,30 @@
+# Secrets (ne jamais versionner)
+service-account-key.json
+*.pem
+*.key
+
+# Données et fichiers d'exécution
+indexing.db
+indexing.db-wal
+indexing.db-shm
+config.yaml
+priorities.json
+priorities/
+current_port.txt
+
+# Logs
+*.log
+launch_log.txt
+
+# Caches Python / outils
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Artefacts système Windows
+nul
+Thumbs.db
+desktop.ini
+.DS_Store

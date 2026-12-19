@@ -1,0 +1,15 @@
+# Exemple de configuration locale.
+# Copier ce fichier en `config.yaml` et adapter les valeurs.
+# `config.yaml` n'est pas versionné (voir .gitignore).
+
+service_account_path: "service-account-key.json"
+database_path: "indexing.db"
+
+# Domaine initial, utilisé uniquement si la base est vide.
+site_url: "https://example.com/"
+sitemap_url: "https://example.com/sitemap.xml"
+
+api_rate_limit_seconds: 1
+api_max_retries: 3
+api_retry_delay_seconds: 5
+log_level: "INFO"
